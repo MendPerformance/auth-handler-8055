@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: auth-handler-8055
+  namespace: MendPerformance
+  annotations:
+    github.com/project-slug: MendPerformance/auth-handler-8055
+spec:
+  type: service
+  lifecycle: unknown
+  owner: mend.io
